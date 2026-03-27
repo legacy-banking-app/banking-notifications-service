@@ -1,0 +1,8 @@
+confluent-kafka
+avro-python3
+pydantic>=2.0
+pydantic-settings
+python-dotenv
+structlog
+pytest
+pytest-asyncio

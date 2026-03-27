@@ -1,0 +1,13 @@
+[project]
+name = "banking-notifications-service"
+version = "1.0.0"
+description = "FNB banking notification service — Kafka consumer for account and loan events"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
